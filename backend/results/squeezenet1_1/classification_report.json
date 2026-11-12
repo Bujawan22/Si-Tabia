@@ -1,0 +1,63 @@
+{
+  "Bacterial Spot": {
+    "precision": 0.9565217391304348,
+    "recall": 0.9565217391304348,
+    "f1-score": 0.9565217391304348,
+    "support": 23.0
+  },
+  "Cercospora Leaf Spot": {
+    "precision": 1.0,
+    "recall": 0.9629629629629629,
+    "f1-score": 0.9811320754716981,
+    "support": 27.0
+  },
+  "Curl Virus": {
+    "precision": 0.984375,
+    "recall": 0.984375,
+    "f1-score": 0.984375,
+    "support": 64.0
+  },
+  "Healthy Leaf": {
+    "precision": 0.9577464788732394,
+    "recall": 0.9855072463768116,
+    "f1-score": 0.9714285714285714,
+    "support": 69.0
+  },
+  "Layu Fusarium & Layu Bakteri": {
+    "precision": 0.875,
+    "recall": 1.0,
+    "f1-score": 0.9333333333333333,
+    "support": 7.0
+  },
+  "Nutrition Deficiency": {
+    "precision": 1.0,
+    "recall": 0.9850746268656716,
+    "f1-score": 0.9924812030075187,
+    "support": 67.0
+  },
+  "Thrips & Tungau": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 7.0
+  },
+  "White spot": {
+    "precision": 1.0,
+    "recall": 0.9666666666666667,
+    "f1-score": 0.9830508474576272,
+    "support": 30.0
+  },
+  "accuracy": 0.9795918367346939,
+  "macro avg": {
+    "precision": 0.9717054022504593,
+    "recall": 0.9801385302503185,
+    "f1-score": 0.975290346228648,
+    "support": 294.0
+  },
+  "weighted avg": {
+    "precision": 0.9803044457219507,
+    "recall": 0.9795918367346939,
+    "f1-score": 0.979728696683242,
+    "support": 294.0
+  }
+}

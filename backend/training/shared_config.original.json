@@ -1,0 +1,50 @@
+{
+  "protocol_name": "cabai_seragam_v1",
+  "dataset_dir": "/home/robot/Documents/DEVA/cabai_sc/Chili Leaf Disease 512",
+  "split_file": "/home/robot/Documents/DEVA/cabai_sc/datasets/split_shared_seed42.json",
+  "result_root": "/home/robot/Documents/DEVA/cabai_sc/chiliresult_seragam",
+  "expected_class_count": 8,
+  "training": {
+    "epochs": 200,
+    "batch_size": 128,
+    "image_size": 224,
+    "backbone_lr": 0.00001,
+    "classifier_lr": 0.0001,
+    "classifier_dropout": 0.2,
+    "head_init_std": 0.01,
+    "optimizer_name": "Adam",
+    "weight_decay": 0.0,
+    "loss_name": "weighted_cross_entropy",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 3,
+    "patience": 10,
+    "min_delta": 0.0,
+    "seed": 42,
+    "split_seed": 42,
+    "ratios": [0.7, 0.15, 0.15],
+    "num_workers": 0,
+    "device": "cuda",
+    "benchmark_warmup": 30,
+    "benchmark_repeats": 100
+  },
+  "normalization": {
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225],
+    "max_pixel_value": 255.0
+  },
+  "augmentation": {
+    "crop_scale": [0.8, 1.0],
+    "crop_ratio": [0.9, 1.1],
+    "horizontal_flip_p": 0.5,
+    "rotate_limit": 15,
+    "rotate_p": 0.5,
+    "brightness_limit": 0.15,
+    "contrast_limit": 0.15,
+    "brightness_contrast_p": 0.3,
+    "jitter_brightness": 0.05,
+    "jitter_contrast": 0.05,
+    "jitter_saturation": 0.1,
+    "jitter_hue": 0.01,
+    "jitter_p": 0.2
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "stop_reason": "early_stopping",
+  "epochs_requested": 200,
+  "epochs_completed": 48,
+  "best_epoch": 38,
+  "best_val_macro_f1": 0.99151095002073,
+  "epochs_without_improvement": 10,
+  "patience": 10,
+  "monitor": "val_macro_f1",
+  "min_delta": 0.0
+}

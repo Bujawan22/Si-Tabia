@@ -1,0 +1,14 @@
+torch==2.14.1
+torchvision==0.29.1
+timm==1.0.30
+albumentations
+numpy==1.26.4
+opencv-python-headless
+scikit-learn==1.5.1
+matplotlib==3.9.2
+fastapi
+uvicorn
+python-multipart
+openai
+python-dotenv==0.21.0
+pydantic==2.8.2

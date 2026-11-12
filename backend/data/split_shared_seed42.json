@@ -1,0 +1,7844 @@
+{
+  "class_names": [
+    "Bacterial Spot",
+    "Cercospora Leaf Spot",
+    "Curl Virus",
+    "Healthy Leaf",
+    "Layu Fusarium & Layu Bakteri",
+    "Nutrition Deficiency",
+    "Thrips & Tungau",
+    "White spot"
+  ],
+  "seed": 42,
+  "ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "train": [
+    {
+      "path": "Curl Virus/Curl Virus00075.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00140.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00395.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00193.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00199.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00288.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00270.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00065.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00077.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00092.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00158.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00038.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00127.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00095.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00178.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00394.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00336.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00049.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00105.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00207.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00298.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00023.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00124.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00082.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00423.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00063.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00149.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00050.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00050.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00156.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00196.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00149.JPG",
+      "label": 1
+    },
+    {
+      "path": "Thrips & Tungau/test_000527.jpg",
+      "label": 6
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00010.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00210.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00230.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00046.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00354.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00141.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00159.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00146.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00451.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00149.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00008.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00411.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00065.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00062.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00401.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00006.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00367.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00175.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00086.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00441.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00339.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00337.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00276.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00105.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00136.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00083.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00236.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00392.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00144.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00076.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00423.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00139.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00174.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00296.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00160.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00442.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00392.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00031.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00037.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00383.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00365.JPG",
+      "label": 3
+    },
+    {
+      "path": "Thrips & Tungau/train_000314.jpg",
+      "label": 6
+    },
+    {
+      "path": "Curl Virus/Curl Virus00213.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00032.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00072.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00348.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00096.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00418.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00154.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00267.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00102.JPG",
+      "label": 0
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000236.jpg",
+      "label": 4
+    },
+    {
+      "path": "Curl Virus/Curl Virus00168.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00190.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00348.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00138.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00301.JPG",
+      "label": 2
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000265.jpg",
+      "label": 4
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00214.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00334.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00093.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00206.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00243.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00011.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00143.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00324.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00164.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00057.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00265.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00202.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00191.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00150.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00107.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00155.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00325.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00064.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00266.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00041.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00284.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00006.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00110.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00018.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00448.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00398.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00410.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00219.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00015.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00274.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00375.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00104.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00132.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00298.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00204.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00259.JPG",
+      "label": 2
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/valid_000462.jpg",
+      "label": 4
+    },
+    {
+      "path": "White spot/White spot00094.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00373.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00068.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00128.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00271.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00094.JPG",
+      "label": 0
+    },
+    {
+      "path": "White spot/White spot00155.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00119.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00315.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00231.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00263.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00111.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00090.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00216.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00242.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00259.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00100.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00102.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00129.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00251.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00113.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00016.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00323.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00019.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00275.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00182.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00299.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00201.JPG",
+      "label": 2
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000249.jpg",
+      "label": 4
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00044.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00425.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00295.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00069.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00199.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00066.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00044.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00176.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00174.JPG",
+      "label": 1
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00030.JPG",
+      "label": 0
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00014.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00409.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00277.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00113.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00241.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00159.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00345.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00078.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00421.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00198.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00152.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00283.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00062.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00095.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00140.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00291.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00036.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00133.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00055.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00077.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00378.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00061.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00169.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00376.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00054.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00125.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00032.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00414.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00408.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00025.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00399.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00035.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00271.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00342.JPG",
+      "label": 3
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/test_000521.jpg",
+      "label": 4
+    },
+    {
+      "path": "Curl Virus/Curl Virus00009.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00173.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00430.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00076.JPG",
+      "label": 0
+    },
+    {
+      "path": "White spot/White spot00098.JPG",
+      "label": 7
+    },
+    {
+      "path": "White spot/White spot00170.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00042.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00283.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00143.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00009.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00015.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00029.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00310.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00162.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00048.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00387.JPG",
+      "label": 5
+    },
+    {
+      "path": "Thrips & Tungau/train_000330.jpg",
+      "label": 6
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00087.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00065.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00403.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00189.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00322.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00011.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00020.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00104.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00108.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00005.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00050.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00299.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00017.JPG",
+      "label": 0
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/valid_000466.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00246.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00044.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00145.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00132.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00267.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00177.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00136.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00118.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00025.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00157.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00031.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00390.JPG",
+      "label": 2
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000245.jpg",
+      "label": 4
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00418.JPG",
+      "label": 5
+    },
+    {
+      "path": "Thrips & Tungau/train_000342.jpg",
+      "label": 6
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00060.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00205.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00117.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00011.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00131.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00028.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00324.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00115.JPG",
+      "label": 7
+    },
+    {
+      "path": "White spot/White spot00068.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00114.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00146.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00013.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00157.JPG",
+      "label": 1
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000239.jpg",
+      "label": 4
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00363.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00034.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00335.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00371.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00059.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00362.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00048.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00443.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00235.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00153.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00258.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00087.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00253.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00113.JPG",
+      "label": 0
+    },
+    {
+      "path": "White spot/White spot00141.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00034.JPG",
+      "label": 1
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00124.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00024.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00078.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00096.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00006.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00023.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00155.JPG",
+      "label": 0
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00144.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00200.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00305.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00020.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00099.JPG",
+      "label": 1
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000267.jpg",
+      "label": 4
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00171.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00367.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00366.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00328.JPG",
+      "label": 2
+    },
+    {
+      "path": "Thrips & Tungau/valid_000475.jpg",
+      "label": 6
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00220.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00369.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00030.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00112.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00039.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00077.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00065.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00032.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00244.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00150.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00097.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00343.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00016.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00042.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00337.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00107.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00007.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00083.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00373.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00040.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00268.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00230.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00029.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00414.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00040.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00136.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00405.JPG",
+      "label": 3
+    },
+    {
+      "path": "Thrips & Tungau/train_000312.jpg",
+      "label": 6
+    },
+    {
+      "path": "White spot/White spot00073.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00296.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00042.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00135.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00139.JPG",
+      "label": 0
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00114.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00159.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00302.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00162.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00169.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00066.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00248.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00427.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00209.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00270.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00266.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00071.JPG",
+      "label": 1
+    },
+    {
+      "path": "Thrips & Tungau/valid_000474.jpg",
+      "label": 6
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00079.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00088.JPG",
+      "label": 3
+    },
+    {
+      "path": "Thrips & Tungau/train_000322.jpg",
+      "label": 6
+    },
+    {
+      "path": "Curl Virus/Curl Virus00135.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00110.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00405.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00061.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00072.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00167.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00137.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00261.JPG",
+      "label": 3
+    },
+    {
+      "path": "Thrips & Tungau/train_000318.jpg",
+      "label": 6
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00288.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00372.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00320.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00242.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00097.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00265.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00180.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00189.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00301.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00054.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00420.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00058.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00074.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00194.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00151.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00197.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00031.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00099.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00035.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00099.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00054.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00198.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00035.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00240.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00024.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00417.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00092.JPG",
+      "label": 0
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00066.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00203.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00331.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00325.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00259.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00308.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00027.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00282.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00107.JPG",
+      "label": 5
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/test_000518.jpg",
+      "label": 4
+    },
+    {
+      "path": "Curl Virus/Curl Virus00055.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00212.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00351.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00068.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00083.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00144.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00388.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00073.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00159.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00082.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00217.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00297.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00200.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00384.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00410.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00219.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00029.JPG",
+      "label": 0
+    },
+    {
+      "path": "Thrips & Tungau/train_000324.jpg",
+      "label": 6
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000258.jpg",
+      "label": 4
+    },
+    {
+      "path": "Curl Virus/Curl Virus00317.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00425.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00402.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00433.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00300.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00182.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00116.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00143.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00365.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00152.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00169.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00146.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00102.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00227.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00099.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00367.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00405.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00228.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00153.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00070.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00071.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00226.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00205.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00372.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00056.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00105.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00157.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00096.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00004.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00177.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00252.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00176.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00429.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00014.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00084.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00454.JPG",
+      "label": 3
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000237.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00118.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00061.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00333.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00105.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00131.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00114.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00112.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00260.JPG",
+      "label": 2
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000234.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00385.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00134.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00376.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00148.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00141.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00429.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00173.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00357.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00049.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00384.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00351.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00086.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00293.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00406.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00361.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00364.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00458.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00083.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00177.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00154.JPG",
+      "label": 1
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000244.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00437.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00049.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00327.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00047.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00339.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00082.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00255.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00019.JPG",
+      "label": 0
+    },
+    {
+      "path": "White spot/White spot00071.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00115.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00315.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00008.JPG",
+      "label": 2
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000264.jpg",
+      "label": 4
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00179.JPG",
+      "label": 5
+    },
+    {
+      "path": "Thrips & Tungau/train_000344.jpg",
+      "label": 6
+    },
+    {
+      "path": "Thrips & Tungau/test_000529.jpg",
+      "label": 6
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00036.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00006.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00018.JPG",
+      "label": 1
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000235.jpg",
+      "label": 4
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000247.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00130.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00243.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00349.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00002.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00332.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00163.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00066.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00223.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00152.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00160.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00012.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00085.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00148.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00108.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00277.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00025.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00001.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00068.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00137.JPG",
+      "label": 7
+    },
+    {
+      "path": "White spot/White spot00028.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00340.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00142.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00180.JPG",
+      "label": 1
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00143.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00231.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00440.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00161.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00278.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00065.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00356.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00091.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00124.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00407.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00177.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00258.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00357.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00284.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00442.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00100.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00323.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00170.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00209.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00062.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00089.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00110.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00021.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00119.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00186.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00077.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00100.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00243.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00221.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00093.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00224.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00095.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00097.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00311.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00076.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00167.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00121.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00357.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00194.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00213.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00106.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00012.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00049.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00115.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00171.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00291.JPG",
+      "label": 2
+    },
+    {
+      "path": "Thrips & Tungau/valid_000473.jpg",
+      "label": 6
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00366.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00329.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00030.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00021.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00137.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00440.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00119.JPG",
+      "label": 1
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00026.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00117.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00040.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00047.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00012.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00136.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00024.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00156.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00027.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00091.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00015.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00065.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00370.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00156.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00086.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00074.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00023.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00118.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00266.JPG",
+      "label": 5
+    },
+    {
+      "path": "Thrips & Tungau/train_000332.jpg",
+      "label": 6
+    },
+    {
+      "path": "Curl Virus/Curl Virus00394.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00445.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00045.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00351.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00058.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00024.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00141.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00424.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00321.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00166.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00330.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00105.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00198.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00031.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00008.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00247.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00027.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00140.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00225.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00135.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00071.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00391.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00258.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00270.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00232.JPG",
+      "label": 3
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000241.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00190.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00005.JPG",
+      "label": 0
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00127.JPG",
+      "label": 1
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00067.JPG",
+      "label": 0
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00031.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00103.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00287.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00046.JPG",
+      "label": 1
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000263.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00059.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00358.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00181.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00060.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00316.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00047.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00091.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00173.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00045.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00333.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00079.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00256.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00028.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00181.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00400.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00126.JPG",
+      "label": 0
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00001.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00106.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00363.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00077.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00427.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00112.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00089.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00242.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00314.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00100.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00088.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00151.JPG",
+      "label": 7
+    },
+    {
+      "path": "Thrips & Tungau/train_000320.jpg",
+      "label": 6
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00165.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00382.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00048.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00099.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00291.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00167.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00223.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00044.JPG",
+      "label": 0
+    },
+    {
+      "path": "Thrips & Tungau/train_000329.jpg",
+      "label": 6
+    },
+    {
+      "path": "White spot/White spot00052.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00352.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00067.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00436.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00415.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00109.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00080.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00115.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00111.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00172.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00438.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00162.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00191.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00084.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00098.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00133.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00013.JPG",
+      "label": 0
+    },
+    {
+      "path": "White spot/White spot00089.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00412.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00221.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00249.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00057.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00315.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00347.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00183.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00037.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00144.JPG",
+      "label": 0
+    },
+    {
+      "path": "Thrips & Tungau/train_000311.jpg",
+      "label": 6
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00191.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00432.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00391.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00346.JPG",
+      "label": 2
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/test_000520.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00161.JPG",
+      "label": 3
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000248.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00386.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00349.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00102.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00212.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00011.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00421.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00051.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00130.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00023.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00292.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00272.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00272.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00305.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00004.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00410.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00318.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00206.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00412.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00063.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00010.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00016.JPG",
+      "label": 1
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000253.jpg",
+      "label": 4
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00043.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00409.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00019.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00050.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00122.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00010.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00135.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00290.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00163.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00061.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00150.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00331.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00128.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00254.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00017.JPG",
+      "label": 3
+    },
+    {
+      "path": "Thrips & Tungau/train_000323.jpg",
+      "label": 6
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000240.jpg",
+      "label": 4
+    },
+    {
+      "path": "Curl Virus/Curl Virus00137.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00038.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00327.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00345.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00165.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00294.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00328.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00333.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00290.JPG",
+      "label": 5
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000238.jpg",
+      "label": 4
+    },
+    {
+      "path": "Curl Virus/Curl Virus00221.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00383.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00256.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00237.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00078.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00303.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00361.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00026.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00176.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00111.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00074.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00147.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00161.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00402.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00145.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00435.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00444.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00085.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00177.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00344.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00036.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00172.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00067.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00286.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00222.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00016.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00064.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00064.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00004.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00018.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00264.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00411.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00103.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00320.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00332.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00158.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00413.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00035.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00071.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00151.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00298.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00202.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00193.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00080.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00349.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00264.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00082.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00164.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00175.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00013.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00302.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00162.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00304.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00052.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00018.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00359.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00058.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00112.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00043.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00185.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00133.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00163.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00034.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00166.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00167.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00183.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00124.JPG",
+      "label": 5
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000266.jpg",
+      "label": 4
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00056.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00007.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00324.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00112.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00220.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00084.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00217.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00034.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00378.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00097.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00178.JPG",
+      "label": 7
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000259.jpg",
+      "label": 4
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00007.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00050.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00052.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00359.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00379.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00109.JPG",
+      "label": 7
+    },
+    {
+      "path": "White spot/White spot00140.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00062.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00214.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00045.JPG",
+      "label": 1
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00120.JPG",
+      "label": 0
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00037.JPG",
+      "label": 1
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00071.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00382.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00081.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00419.JPG",
+      "label": 3
+    },
+    {
+      "path": "Thrips & Tungau/train_000338.jpg",
+      "label": 6
+    },
+    {
+      "path": "White spot/White spot00078.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00097.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00116.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00035.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00049.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00093.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00026.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00262.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00169.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00287.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00196.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00241.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00276.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00043.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00203.JPG",
+      "label": 3
+    },
+    {
+      "path": "Thrips & Tungau/train_000343.jpg",
+      "label": 6
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00182.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00335.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00010.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00279.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00184.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00375.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00090.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00224.JPG",
+      "label": 2
+    },
+    {
+      "path": "Thrips & Tungau/train_000327.jpg",
+      "label": 6
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00417.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00300.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00228.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00055.JPG",
+      "label": 7
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000260.jpg",
+      "label": 4
+    },
+    {
+      "path": "Curl Virus/Curl Virus00105.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00218.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00033.JPG",
+      "label": 1
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00016.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00111.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00232.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00101.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00210.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00141.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00306.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00378.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00188.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00338.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00297.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00276.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00434.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00211.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00104.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00179.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00230.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00052.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00420.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00188.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00368.JPG",
+      "label": 2
+    },
+    {
+      "path": "Thrips & Tungau/train_000308.jpg",
+      "label": 6
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00022.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00016.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00028.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00319.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00148.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00104.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00390.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00180.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00149.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00192.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00073.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00197.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00013.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00302.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00273.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00090.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00289.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00366.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00404.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00035.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00140.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00381.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00114.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00332.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00379.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00057.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00172.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00341.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00145.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00194.JPG",
+      "label": 5
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000250.jpg",
+      "label": 4
+    },
+    {
+      "path": "White spot/White spot00077.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00009.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00138.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00161.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00003.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00081.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00001.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00048.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00369.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00409.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00042.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00094.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00229.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00396.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00038.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00188.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00372.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00147.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00037.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00433.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00040.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00228.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00345.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00413.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00206.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00123.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00067.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00002.JPG",
+      "label": 2
+    },
+    {
+      "path": "Thrips & Tungau/valid_000472.jpg",
+      "label": 6
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000229.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00149.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00045.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00187.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00121.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00328.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00204.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00300.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00045.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00127.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00096.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00185.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00026.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00321.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00029.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00010.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00125.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00044.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00085.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00156.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00131.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00108.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00171.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00021.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00063.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00213.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00032.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00251.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00322.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00260.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00383.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00128.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00003.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00040.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00178.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00067.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00135.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00304.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00090.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00109.JPG",
+      "label": 0
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00079.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00022.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00070.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00119.JPG",
+      "label": 2
+    },
+    {
+      "path": "Thrips & Tungau/train_000310.jpg",
+      "label": 6
+    },
+    {
+      "path": "Thrips & Tungau/train_000340.jpg",
+      "label": 6
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00269.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00411.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00010.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00413.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00225.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00057.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00375.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00269.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00083.JPG",
+      "label": 1
+    },
+    {
+      "path": "Thrips & Tungau/train_000333.jpg",
+      "label": 6
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00355.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00186.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00007.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00129.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00353.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00338.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00095.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00211.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00380.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00080.JPG",
+      "label": 0
+    },
+    {
+      "path": "White spot/White spot00168.JPG",
+      "label": 7
+    },
+    {
+      "path": "Thrips & Tungau/train_000346.jpg",
+      "label": 6
+    },
+    {
+      "path": "White spot/White spot00152.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00374.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00142.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00107.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00245.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00098.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00347.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00331.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00312.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00116.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00168.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00211.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00087.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00039.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00248.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00069.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00249.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00358.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00120.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00132.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00364.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00398.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00283.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00281.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00033.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00344.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00416.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00079.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00041.JPG",
+      "label": 2
+    },
+    {
+      "path": "Thrips & Tungau/train_000326.jpg",
+      "label": 6
+    },
+    {
+      "path": "White spot/White spot00106.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00279.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00014.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00263.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00160.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00091.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00344.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00025.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00138.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00118.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00141.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00365.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00019.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00041.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00138.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00160.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00368.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00175.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00240.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00146.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00106.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00395.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00201.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00126.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00199.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00284.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00033.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00352.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00079.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00001.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00139.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00168.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00078.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00208.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00101.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00031.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00023.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00182.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00179.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00236.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00123.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00084.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00245.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00041.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00377.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00128.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00408.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00380.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00029.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00216.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00019.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00309.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00125.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00070.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00297.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00254.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00067.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00268.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00314.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00382.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00363.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00238.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00085.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00120.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00250.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00265.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00109.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00036.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00275.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00215.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00124.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00074.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00343.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00217.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00144.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00244.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00087.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00327.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00022.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00056.JPG",
+      "label": 1
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000261.jpg",
+      "label": 4
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00441.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00250.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00309.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00061.JPG",
+      "label": 0
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000232.jpg",
+      "label": 4
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00088.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00431.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00120.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00368.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00033.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00251.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00207.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00140.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00257.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00110.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00389.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00037.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00208.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00025.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00051.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00080.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00123.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00129.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00032.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00110.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00329.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00225.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00373.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00017.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00317.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00123.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00241.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00139.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00063.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00157.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00042.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00070.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00439.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00114.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00395.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00134.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00057.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00143.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00057.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00330.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00136.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00167.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00020.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00231.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00005.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00311.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00419.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00068.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00123.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00353.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00358.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00159.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00171.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00234.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00127.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00175.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00074.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00099.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00038.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00075.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00189.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00307.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00381.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00003.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00263.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00132.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00377.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00019.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00295.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00369.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00091.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00234.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00080.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00260.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00017.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00070.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00165.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00062.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00125.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00257.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00426.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00212.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00346.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00432.JPG",
+      "label": 5
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000243.jpg",
+      "label": 4
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00047.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00400.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00280.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00186.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00055.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00083.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00139.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00178.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00132.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00184.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00377.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00072.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00030.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00444.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00039.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00090.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00203.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00153.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00115.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00210.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00274.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00416.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00101.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00208.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00164.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00142.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00329.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00013.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00157.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00356.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00320.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00135.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00133.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00325.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00133.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00316.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00200.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00022.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00450.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00004.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00255.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00286.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00002.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00417.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00134.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00089.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00094.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00037.JPG",
+      "label": 7
+    },
+    {
+      "path": "White spot/White spot00043.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00304.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00046.JPG",
+      "label": 2
+    },
+    {
+      "path": "Thrips & Tungau/test_000531.jpg",
+      "label": 6
+    },
+    {
+      "path": "Thrips & Tungau/train_000341.jpg",
+      "label": 6
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00074.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00396.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00348.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00174.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00006.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00233.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00334.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00008.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00392.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00195.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00091.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00043.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00179.JPG",
+      "label": 7
+    },
+    {
+      "path": "Thrips & Tungau/train_000309.jpg",
+      "label": 6
+    },
+    {
+      "path": "Curl Virus/Curl Virus00025.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00399.JPG",
+      "label": 2
+    },
+    {
+      "path": "Thrips & Tungau/train_000335.jpg",
+      "label": 6
+    },
+    {
+      "path": "White spot/White spot00005.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00340.JPG",
+      "label": 5
+    },
+    {
+      "path": "Thrips & Tungau/train_000321.jpg",
+      "label": 6
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00156.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00147.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00171.JPG",
+      "label": 7
+    },
+    {
+      "path": "White spot/White spot00184.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00261.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00313.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00233.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00245.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00354.JPG",
+      "label": 5
+    },
+    {
+      "path": "Thrips & Tungau/test_000528.jpg",
+      "label": 6
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00307.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00252.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00012.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00109.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00253.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00343.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00060.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00052.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00102.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00191.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00094.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00408.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00006.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00163.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00033.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00376.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00072.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00423.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00125.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00404.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00085.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00066.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00021.JPG",
+      "label": 1
+    },
+    {
+      "path": "Thrips & Tungau/train_000316.jpg",
+      "label": 6
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00436.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00390.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00437.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00183.JPG",
+      "label": 7
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/valid_000465.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00116.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00236.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00178.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00132.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00056.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00175.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00020.JPG",
+      "label": 7
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000254.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00145.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00310.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00081.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00293.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00420.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00059.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00058.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00248.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00294.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00397.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00088.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00158.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00172.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00150.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00056.JPG",
+      "label": 0
+    }
+  ],
+  "val": [
+    {
+      "path": "Healthy Leaf/Healthy Leaf00098.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00393.JPG",
+      "label": 5
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000255.jpg",
+      "label": 4
+    },
+    {
+      "path": "White spot/White spot00017.JPG",
+      "label": 7
+    },
+    {
+      "path": "Thrips & Tungau/train_000336.jpg",
+      "label": 6
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00002.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00147.JPG",
+      "label": 0
+    },
+    {
+      "path": "White spot/White spot00102.JPG",
+      "label": 7
+    },
+    {
+      "path": "White spot/White spot00164.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00426.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00273.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00165.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00342.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00290.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00084.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00238.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00089.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00407.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00113.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00089.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00274.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00103.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00195.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00051.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00396.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00293.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00374.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00155.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00130.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00126.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00003.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00239.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00337.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00015.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00076.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00104.JPG",
+      "label": 0
+    },
+    {
+      "path": "White spot/White spot00187.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00100.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00239.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00439.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00347.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00255.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00030.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00180.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00330.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00123.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00202.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00128.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00183.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00434.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00457.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00024.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00169.JPG",
+      "label": 1
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000231.jpg",
+      "label": 4
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00085.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00117.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00322.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00011.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00134.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00064.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00003.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00033.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00003.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00093.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00107.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00371.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00047.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00223.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00120.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00146.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00303.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00119.JPG",
+      "label": 5
+    },
+    {
+      "path": "Thrips & Tungau/train_000325.jpg",
+      "label": 6
+    },
+    {
+      "path": "Curl Virus/Curl Virus00271.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00109.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00362.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00421.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00005.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00073.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00246.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00189.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00190.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00312.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00080.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00289.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00264.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00024.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00151.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00076.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00104.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00195.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00303.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00154.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00326.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00075.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00360.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00045.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00282.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00371.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00053.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00239.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00162.JPG",
+      "label": 7
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000233.jpg",
+      "label": 4
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00044.JPG",
+      "label": 1
+    },
+    {
+      "path": "Thrips & Tungau/train_000339.jpg",
+      "label": 6
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00046.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00001.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00153.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00309.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00326.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00005.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00240.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00113.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00002.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00254.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00201.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00335.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00020.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00060.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00401.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00075.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00166.JPG",
+      "label": 1
+    },
+    {
+      "path": "Thrips & Tungau/train_000347.jpg",
+      "label": 6
+    },
+    {
+      "path": "Curl Virus/Curl Virus00350.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00414.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00386.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00117.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00004.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00393.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00126.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00117.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00122.JPG",
+      "label": 5
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000257.jpg",
+      "label": 4
+    },
+    {
+      "path": "White spot/White spot00064.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00039.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00138.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00092.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00374.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00023.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00117.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00339.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00142.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00391.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00412.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00125.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00148.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00229.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00014.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00268.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00316.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00054.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00098.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00249.JPG",
+      "label": 3
+    },
+    {
+      "path": "Thrips & Tungau/train_000334.jpg",
+      "label": 6
+    },
+    {
+      "path": "White spot/White spot00148.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00086.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00197.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00002.JPG",
+      "label": 0
+    },
+    {
+      "path": "White spot/White spot00093.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00017.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00253.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00306.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00289.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00012.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00161.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00021.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00034.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00282.JPG",
+      "label": 5
+    },
+    {
+      "path": "Thrips & Tungau/train_000315.jpg",
+      "label": 6
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00103.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00137.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00122.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00179.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00026.JPG",
+      "label": 2
+    },
+    {
+      "path": "Thrips & Tungau/train_000313.jpg",
+      "label": 6
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00386.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00364.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00246.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00181.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00151.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00388.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00119.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00399.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00145.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00107.JPG",
+      "label": 0
+    },
+    {
+      "path": "White spot/White spot00092.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00131.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00164.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00027.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00051.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00234.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00096.JPG",
+      "label": 2
+    },
+    {
+      "path": "Thrips & Tungau/train_000345.jpg",
+      "label": 6
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00073.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00121.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00393.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00007.JPG",
+      "label": 0
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00129.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00381.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00041.JPG",
+      "label": 7
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000252.jpg",
+      "label": 4
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00072.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00184.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00388.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00406.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00447.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00278.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00446.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00028.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00027.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00267.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00406.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00020.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00070.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00059.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00456.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00370.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00008.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00026.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00215.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00361.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00220.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00128.JPG",
+      "label": 5
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/test_000517.jpg",
+      "label": 4
+    },
+    {
+      "path": "Curl Virus/Curl Virus00314.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00098.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00397.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00058.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00350.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00313.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00407.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00387.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00081.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00312.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00443.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00153.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00158.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00149.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00153.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00294.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00134.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00326.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00046.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00313.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00280.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00281.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00173.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00229.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00350.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00403.JPG",
+      "label": 2
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000242.jpg",
+      "label": 4
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00116.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00238.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00014.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00158.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00081.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00286.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00256.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00346.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00277.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00424.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00062.JPG",
+      "label": 1
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00073.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00360.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00166.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00166.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00192.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00252.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00257.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00090.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00224.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00115.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00288.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00088.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00094.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00034.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00106.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00250.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00040.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00011.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00273.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00226.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00247.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00188.JPG",
+      "label": 5
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000251.jpg",
+      "label": 4
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00087.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00227.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00311.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00068.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00142.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00127.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00093.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00151.JPG",
+      "label": 2
+    }
+  ],
+  "test": [
+    {
+      "path": "Curl Virus/Curl Virus00069.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00237.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00385.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00205.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00049.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00428.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00121.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00084.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00069.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00185.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00319.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00022.JPG",
+      "label": 3
+    },
+    {
+      "path": "Thrips & Tungau/train_000317.jpg",
+      "label": 6
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00059.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00380.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00015.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00280.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00050.JPG",
+      "label": 7
+    },
+    {
+      "path": "Thrips & Tungau/test_000530.jpg",
+      "label": 6
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00195.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00235.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00122.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00261.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00181.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00009.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00078.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00069.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00048.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00101.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00152.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00338.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00092.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00129.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00111.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00131.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00389.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00398.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00296.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00097.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00043.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00004.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00308.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00154.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00144.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00402.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00056.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00081.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00292.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00168.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00194.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00355.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00287.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00069.JPG",
+      "label": 1
+    },
+    {
+      "path": "White spot/White spot00136.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00262.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00272.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00384.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00415.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00193.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00015.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00142.JPG",
+      "label": 0
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00118.JPG",
+      "label": 1
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00055.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00138.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00452.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00362.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00401.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00018.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00114.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00218.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00196.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00060.JPG",
+      "label": 2
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/test_000519.jpg",
+      "label": 4
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00430.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00352.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00088.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00275.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00041.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00449.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00279.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00355.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00055.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00428.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00301.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00323.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00014.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00299.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00356.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00053.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00295.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00096.JPG",
+      "label": 1
+    },
+    {
+      "path": "Thrips & Tungau/train_000331.jpg",
+      "label": 6
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000230.jpg",
+      "label": 4
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00113.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00422.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00435.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00063.JPG",
+      "label": 7
+    },
+    {
+      "path": "White spot/White spot00079.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00278.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00285.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00360.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00076.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00336.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00285.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00318.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00009.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00013.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00341.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00032.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00204.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00053.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00438.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00121.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00127.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00216.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00269.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00038.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00418.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00126.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00122.JPG",
+      "label": 7
+    },
+    {
+      "path": "White spot/White spot00174.JPG",
+      "label": 7
+    },
+    {
+      "path": "White spot/White spot00060.JPG",
+      "label": 7
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00064.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00061.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00394.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00129.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00342.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00147.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00046.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00154.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00051.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00389.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00453.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00095.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00051.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00155.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00145.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00247.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00154.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00353.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00118.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00387.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00176.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00215.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00419.JPG",
+      "label": 5
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/valid_000464.jpg",
+      "label": 4
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00103.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00336.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00226.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00218.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00133.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00101.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00397.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00054.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00027.JPG",
+      "label": 1
+    },
+    {
+      "path": "Thrips & Tungau/train_000319.jpg",
+      "label": 6
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00341.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00237.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00111.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00007.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00137.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00156.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00318.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00222.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00063.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00124.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00001.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00455.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00180.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00072.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00075.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00214.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00308.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00130.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00134.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00087.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00306.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00176.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00321.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00170.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00416.JPG",
+      "label": 3
+    },
+    {
+      "path": "White spot/White spot00095.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00121.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00116.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00232.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00281.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00354.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00122.JPG",
+      "label": 0
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00170.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00047.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00415.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00039.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00021.JPG",
+      "label": 0
+    },
+    {
+      "path": "White spot/White spot00139.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00112.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00009.JPG",
+      "label": 7
+    },
+    {
+      "path": "Thrips & Tungau/valid_000476.jpg",
+      "label": 6
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00048.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00155.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00262.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00235.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00187.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00207.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00359.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00130.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00431.JPG",
+      "label": 5
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000256.jpg",
+      "label": 4
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00165.JPG",
+      "label": 5
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00028.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00053.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00422.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00340.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00292.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00147.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00120.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00370.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00131.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00222.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00082.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00192.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00146.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00030.JPG",
+      "label": 1
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00052.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00422.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00012.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00385.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00066.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00150.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00008.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00174.JPG",
+      "label": 2
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000262.jpg",
+      "label": 4
+    },
+    {
+      "path": "Curl Virus/Curl Virus00305.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00185.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00022.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00190.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00036.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00036.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00103.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00092.JPG",
+      "label": 3
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00126.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00152.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00400.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00173.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00042.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00082.JPG",
+      "label": 7
+    },
+    {
+      "path": "Curl Virus/Curl Virus00192.JPG",
+      "label": 2
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/train_000246.jpg",
+      "label": 4
+    },
+    {
+      "path": "White spot/White spot00110.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00227.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00053.JPG",
+      "label": 2
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00130.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00319.JPG",
+      "label": 3
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00038.JPG",
+      "label": 0
+    },
+    {
+      "path": "Curl Virus/Curl Virus00143.JPG",
+      "label": 2
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00233.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00054.JPG",
+      "label": 1
+    },
+    {
+      "path": "Curl Virus/Curl Virus00100.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00029.JPG",
+      "label": 5
+    },
+    {
+      "path": "Thrips & Tungau/train_000337.jpg",
+      "label": 6
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00163.JPG",
+      "label": 1
+    },
+    {
+      "path": "Thrips & Tungau/train_000328.jpg",
+      "label": 6
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00307.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00086.JPG",
+      "label": 7
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00187.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00186.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00209.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00108.JPG",
+      "label": 2
+    },
+    {
+      "path": "Curl Virus/Curl Virus00106.JPG",
+      "label": 2
+    },
+    {
+      "path": "White spot/White spot00018.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00148.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00101.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00160.JPG",
+      "label": 3
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00150.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00285.JPG",
+      "label": 3
+    },
+    {
+      "path": "Curl Virus/Curl Virus00086.JPG",
+      "label": 2
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00403.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00193.JPG",
+      "label": 7
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00039.JPG",
+      "label": 1
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00334.JPG",
+      "label": 5
+    },
+    {
+      "path": "Cercospora Leaf Spot/Cercospora Leaf Spot00108.JPG",
+      "label": 1
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00317.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00219.JPG",
+      "label": 5
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00053.JPG",
+      "label": 0
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00310.JPG",
+      "label": 5
+    },
+    {
+      "path": "White spot/White spot00172.JPG",
+      "label": 7
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00404.JPG",
+      "label": 5
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00244.JPG",
+      "label": 5
+    },
+    {
+      "path": "Curl Virus/Curl Virus00058.JPG",
+      "label": 2
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00059.JPG",
+      "label": 0
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00075.JPG",
+      "label": 0
+    },
+    {
+      "path": "Layu Fusarium & Layu Bakteri/valid_000463.jpg",
+      "label": 4
+    },
+    {
+      "path": "Bacterial Spot/Bacterial Spot00108.JPG",
+      "label": 0
+    },
+    {
+      "path": "Healthy Leaf/Healthy Leaf00170.JPG",
+      "label": 3
+    },
+    {
+      "path": "Nutrition Deficiency/Nutrition Deficiency00379.JPG",
+      "label": 5
+    }
+  ]
+}

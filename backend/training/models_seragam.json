@@ -1,0 +1,7 @@
+{
+  "mobilenet_v3_small": "/home/robot/Documents/DEVA/cabai_sc/chiliresult_seragam/protocol_f37dca49a421/mobilenet_v3_small/mobilenet_v3_small_full_finetune_i58fjdbz/best_mobilenet_v3_small_full_finetune.pth",
+  "shufflenet_v2_x1_0": "/home/robot/Documents/DEVA/cabai_sc/chiliresult_seragam/protocol_f37dca49a421/shufflenet_v2_x1_0/shufflenet_v2_x1_0_full_finetune_vqmwhofq/best_shufflenet_v2_x1_0_full_finetune.pth",
+  "squeezenet1_1": "/home/robot/Documents/DEVA/cabai_sc/chiliresult_seragam/protocol_f37dca49a421/squeezenet1_1/squeezenet1_1_full_finetune_z05f03bd/best_squeezenet1_1_full_finetune.pth",
+  "ghostnet_100": "/home/robot/Documents/DEVA/cabai_sc/chiliresult_seragam/protocol_f37dca49a421/ghostnet_100/ghostnet_100_full_finetune_68xmiu9m/best_ghostnet_100_full_finetune.pth",
+  "mobilevit_xxs": "/home/robot/Documents/DEVA/cabai_sc/chiliresult_seragam/protocol_f37dca49a421/mobilevit_xxs/mobilevit_xxs_full_finetune_9zry68hc/best_mobilevit_xxs_full_finetune.pth"
+}

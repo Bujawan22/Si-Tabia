@@ -1,0 +1,34 @@
+{
+  "test": {
+    "accuracy": 0.8605442176870748,
+    "macro_precision": 0.890251247593093,
+    "macro_recall": 0.9213984425697599,
+    "macro_f1": 0.8884173856134544,
+    "loss": 0.8332776582108258
+  },
+  "best_val_macro_f1": 0.8643854624023817,
+  "best_epoch": 59,
+  "stop_reason": "early_stopping",
+  "epochs_requested": 200,
+  "epochs_without_improvement": 10,
+  "early_stopping_min_delta": 0.0,
+  "strategy": "full_finetune_single_stage",
+  "epochs_completed": 69,
+  "training_seconds": 334.63601589400787,
+  "training_time_scope": "training loop including validation, logging, checkpoints and optimizer setup",
+  "efficiency": {
+    "batch_size": 1,
+    "precision": "float32",
+    "warmup": 30,
+    "repeats": 100,
+    "mean_ms": 3.691045333398506,
+    "median_ms": 3.67518950952217,
+    "p95_ms": 3.798029333120212,
+    "scope": "model forward only; input already on device",
+    "peak_cuda_allocated_mb": 72.8212890625,
+    "total_parameters": 1261804,
+    "trainable_parameters": 1261804,
+    "trainable_parameters_scope": "all backbone and classifier parameters",
+    "checkpoint_size_mb": 4.9860639572143555
+  }
+}
