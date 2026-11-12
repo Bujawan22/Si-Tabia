@@ -41,7 +41,7 @@ ALLOWED_ORIGINS = [
     if origin.strip()
 ]
 
-MODEL_PATH = Path(__file__).resolve().parent / "models/best_squeezenet1_1.pth"
+MODEL_PATH = Path(__file__).resolve().parent / "best_shufflenet_v2_x1_0.pth"
 DEVICE = "cpu"                  # Ganti menjadi "cuda" jika diperlukan.
 GPT_MODEL = config.get("OPENAI_MODEL") or "gpt-5.4-mini-2026-03-17"
 MAX_UPLOAD_BYTES = 10 * 1024 * 1024

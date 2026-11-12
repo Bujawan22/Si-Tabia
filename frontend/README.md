@@ -1,33 +1,50 @@
-# SiTAbia frontend
+# Frontend SiTAbia
 
-React + Vite frontend for the SiTAbia chili-leaf classifier.
+Frontend SiTAbia dibuat menggunakan React dan Vite untuk mengidentifikasi
+kondisi daun cabai.
 
-## Run locally
+## Persyaratan
 
-1. Start the FastAPI backend from `backend/`.
-2. Copy `.env.example` to `.env.local` and set `VITE_API_BASE_URL` to the backend URL.
-3. From this folder, run:
+- Node.js versi 22.12 atau lebih baru dan npm.
+- Backend FastAPI SiTAbia harus berjalan dan dapat dijangkau oleh browser.
+
+Daftar dependensi frontend tercatat di `package.json`, sedangkan versinya
+dikunci di `package-lock.json`. Anda tidak perlu memasang React atau Vite secara
+global.
+
+## Menjalankan di Windows
+
+1. Jalankan backend dengan mengikuti [panduan penyiapan backend](../backend/README.md).
+   Jika backend berjalan di komputer yang sama, alamat API bawaan frontend adalah
+   `http://127.0.0.1:8000`.
+2. Buka PowerShell di folder utama repository, lalu jalankan:
 
    ```powershell
-   npm install
+   Set-Location frontend
+   if (!(Test-Path .env.local)) { Copy-Item .env.example .env.local }
+   npm ci
    npm run dev
    ```
 
-4. Open the Vite URL shown in the terminal.
+3. Buka alamat lokal yang ditampilkan Vite. Jika backend berjalan di komputer
+   lain, ubah `VITE_API_BASE_URL` di `frontend/.env.local` menjadi alamat backend
+   yang dapat dijangkau.
 
-The browser sends uploaded images to `POST /predict?with_gpt=true` and checks
-`GET /health`. Keep the OpenAI API key in the backend `.env`; never put it in
-frontend environment variables. The backend must allow the frontend's origin in
-`ALLOWED_ORIGINS` for browser requests to work.
+Frontend memeriksa backend melalui `GET /health` dan mengirim gambar untuk
+prediksi ke `POST /predict?with_gpt=true`. Simpan API key OpenAI hanya di file
+`.env` backend—jangan pernah memasukkannya ke variabel lingkungan frontend.
+Agar permintaan dari browser diizinkan, origin frontend harus tercantum di
+`ALLOWED_ORIGINS` pada konfigurasi backend.
 
-Article content is read from `src/data/articles.json`; local cover images are
-stored in `src/assets/articles/`. Article routes use the `#/articles` and
-`#/article/<slug>` hash URLs.
+Konten artikel dibaca dari `src/data/articles.json`, sedangkan gambar sampul
+lokal berada di `src/assets/articles/`. Rute artikel menggunakan alamat hash
+`#/articles` dan `#/article/<slug>`.
 
-Article covers use real photographs sourced from Wikimedia Commons. Source,
-photographer, and license credits appear below the cover on each article detail
-page; the image mapping and license details are maintained in `src/data/articles.js`.
+Gambar artikel menggunakan foto asli dari Wikimedia Commons. Kredit sumber,
+fotografer, dan lisensi ditampilkan di bawah gambar pada halaman detail artikel.
+Pemetaan gambar dan informasi lisensinya dikelola di `src/data/articles.js`.
 
-Successful scan history is stored locally in the browser's IndexedDB, including
-a resized WebP preview and the API response. The latest 20 scans are retained;
-history is not synced to other devices.
+Riwayat pemindaian yang berhasil disimpan secara lokal di IndexedDB browser,
+termasuk pratinjau WebP yang ukurannya telah disesuaikan dan respons API.
+Riwayat menyimpan paling banyak 20 pemindaian dan tidak disinkronkan ke
+perangkat lain.
