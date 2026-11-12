@@ -3,6 +3,8 @@ import { useState } from 'react'
 const links = [
   { route: 'home', label: 'Beranda' },
   { route: 'detect', label: 'Deteksi' },
+  { route: 'history', label: 'Riwayat' },
+  { route: 'articles', label: 'Artikel' },
   { route: 'about', label: 'Tentang' },
 ]
 
@@ -60,9 +62,9 @@ function Header({ activeRoute, health, onNavigate }) {
           {links.map(({ route, label }) => (
             <a
               key={route}
-              className={`nav-link${activeRoute === route ? ' is-active' : ''}`}
+              className={`nav-link${(activeRoute === route || (route === 'articles' && activeRoute.startsWith('article/'))) ? ' is-active' : ''}`}
               href={route === 'home' ? '#/' : `#/${route}`}
-              aria-current={activeRoute === route ? 'page' : undefined}
+              aria-current={(activeRoute === route || (route === 'articles' && activeRoute.startsWith('article/'))) ? 'page' : undefined}
               onClick={() => goTo(route)}
             >
               {label}

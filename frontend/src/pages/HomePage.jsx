@@ -1,3 +1,5 @@
+import ArticleHighlights from '../components/ArticleHighlights.jsx'
+
 function HomePage({ onNavigate }) {
   return (
     <>
@@ -94,6 +96,7 @@ function HomePage({ onNavigate }) {
           </p>
         </div>
       </section>
+      <ArticleHighlights onNavigate={onNavigate} />
     </>
   )
 }

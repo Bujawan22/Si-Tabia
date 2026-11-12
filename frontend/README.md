@@ -19,3 +19,15 @@ The browser sends uploaded images to `POST /predict?with_gpt=true` and checks
 `GET /health`. Keep the OpenAI API key in the backend `.env`; never put it in
 frontend environment variables. The backend must allow the frontend's origin in
 `ALLOWED_ORIGINS` for browser requests to work.
+
+Article content is read from `src/data/articles.json`; local cover images are
+stored in `src/assets/articles/`. Article routes use the `#/articles` and
+`#/article/<slug>` hash URLs.
+
+Article covers use real photographs sourced from Wikimedia Commons. Source,
+photographer, and license credits appear below the cover on each article detail
+page; the image mapping and license details are maintained in `src/data/articles.js`.
+
+Successful scan history is stored locally in the browser's IndexedDB, including
+a resized WebP preview and the API response. The latest 20 scans are retained;
+history is not synced to other devices.

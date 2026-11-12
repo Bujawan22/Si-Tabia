@@ -1,7 +1,7 @@
 import PredictionResult from '../components/PredictionResult.jsx'
 import ProbabilityChart from '../components/ProbabilityChart.jsx'
 
-function ResultsPage({ result, imageUrl, requestStatus, onNavigate }) {
+function ResultsPage({ result, imageUrl, requestStatus, historyNotice, onNavigate }) {
   return (
     <div className="container page-wrap">
       <div className="result-topline">
@@ -14,6 +14,7 @@ function ResultsPage({ result, imageUrl, requestStatus, onNavigate }) {
         </button>
       </div>
       {requestStatus && <p className="error-message" role="alert">{requestStatus}</p>}
+      {historyNotice && <p className="history-notice" role="status">{historyNotice}</p>}
       {result ? (
         <>
           <div className="result-layout">
