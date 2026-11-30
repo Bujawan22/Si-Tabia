@@ -66,11 +66,6 @@ function RecommendationSection({ recommendation }) {
           <StepList title="Yang perlu dihindari" items={recommendation.yang_harus_dihindari} />
           <StepList title="Kapan perlu bantuan" items={recommendation.tanda_perlu_bantuan} />
         </div>
-        <aside className="recommendation-aside">
-          <h3>Batas penilaian</h3>
-          <p>{recommendation.batas_penilaian}</p>
-          <p>Saran ini merupakan informasi awal berdasarkan foto, bukan pengganti pemeriksaan ahli.</p>
-        </aside>
       </div>
     </>
   )

@@ -1,5 +1,4 @@
 import { formatArticleDate } from '../data/articles.js'
-import ArticleImageAttribution from '../components/ArticleImageAttribution.jsx'
 
 function ArticleDetailPage({ article, onNavigate }) {
   if (!article) {
@@ -37,9 +36,6 @@ function ArticleDetailPage({ article, onNavigate }) {
 
       <figure className="article-cover">
         <img src={article.coverImage} alt={article.coverImageAlt} />
-        <figcaption>
-          <ArticleImageAttribution attribution={article.coverImageAttribution} />
-        </figcaption>
       </figure>
 
       <div className="article-body">

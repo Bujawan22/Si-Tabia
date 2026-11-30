@@ -21,7 +21,7 @@ function HomePage({ onNavigate }) {
               Tentang SiTAbia <span aria-hidden="true">→</span>
             </a>
           </div>
-          <p className="hero-note">Analisis awal dari foto · Tidak menggantikan pemeriksaan ahli</p>
+          <p className="hero-note">Analisis awal dari foto</p>
         </div>
         <div className="hero-visual">
           <div className="hero-photo">

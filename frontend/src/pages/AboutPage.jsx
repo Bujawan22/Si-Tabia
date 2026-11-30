@@ -9,7 +9,7 @@ function AboutPage({ onNavigate }) {
       <div className="about-grid">
         <div className="about-copy">
           <p>
-            SiTAbia adalah proyek sistem cerdas yang menggunakan machine learning
+            SiTAbia adalah proyek sistem cerdas 
             untuk mengelompokkan foto daun cabai ke dalam label kondisi yang telah
             dipelajari model.
           </p>

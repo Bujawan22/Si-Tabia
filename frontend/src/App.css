@@ -1255,6 +1255,7 @@
 }
 
 .probability-fill {
+  display: block;
   height: 100%;
   border-radius: inherit;
   background: #91a995;
@@ -1282,7 +1283,7 @@
 
 .recommendation-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(210px, 0.55fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 72px;
 }
 
